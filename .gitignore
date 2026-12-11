@@ -1,0 +1,4 @@
+__pycache__/
+.venv/
+submission.csv
+weights/bge/
